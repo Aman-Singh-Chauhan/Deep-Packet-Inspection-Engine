@@ -1,0 +1,11 @@
+/build/
+/out/
+*.exe
+*.o
+*.obj
+*.dll
+*.pdb
+*.log
+*.cache
+.vscode/
+.idea/
